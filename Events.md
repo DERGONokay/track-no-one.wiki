@@ -4,7 +4,7 @@ The following are the evens we are currently using
 
 ## Events
 
-### KILLER STATS Events
+### Killer
 
 - KILL = Death
 - MAX_KILL = GainExperience_experience_id_29
@@ -15,7 +15,7 @@ The following are the evens we are currently using
 - TEAMKILL = Death. And lookup faction_id
     - `/s:{SERVICE_ID}/get/ps2:v2/character/?character_id={CHARACTER_ID}`
 
-### MEDIC STATS Events
+### Medic
 
 - REVIVE = GainExperience_experience_id_7
 - SQUAD_REVIVE = GainExperience_experience_id_53
@@ -25,7 +25,7 @@ The following are the evens we are currently using
 - SHIELD_REPAIR = GainExperience_experience_id_438
 - SQUAD_SHIELD_REPAIR = GainExperience_experience_id_439
 
-### ENGI STATS Events
+### Eengi
 
 - TERMINAL_REPAIR = GainExperience_experience_id_276
 - GENERATOR_REPAIR = GainExperience_experience_id_87
@@ -102,7 +102,7 @@ The following are the evens we are currently using
   - GainExperience_experience_id_581
   - GainExperience_experience_id_584 (SQUAD)
 
-### SCOUT STATS Events
+### Scout
 
 - Q_SPOT
   - GainExperience_experience_id_36
@@ -120,7 +120,7 @@ The following are the evens we are currently using
 - MOTION_SENSOR_SPOTTER_KILL = GainExperience_experience_id_370
 - SPITFIRE_KILL = GainExperience_experience_id_579
 
-### LOGISTICS STATS Events
+### Logistics
 
 - SUNDERER_SPAWN = GainExperience_experience_id_233
 - GALAXY_SPAWN = GainExperience_experience_id_201
@@ -131,14 +131,14 @@ The following are the evens we are currently using
 - BEACON_KILL = GainExperience_experience_id_270
 - ROUTER_KILL = GainExperience_experience_id_1409
 
-### OBJECTIVE STATS Events
+### Objective
 
 - FACILITY_CAPTURE = PlayerFacilityCapture
 - FACILITY_DEFENSE = PlayerFacilityDefend / GainExperience_experience_id_20
 - POINT_HOLD = GainExperience_experience_id_556
 - POINT_CAPTURE = GainExperience_experience_id_557
 
-### ANTI-VEHICLE STATS Events
+### Anti-Vehicle
 
 - VEHICLE_DESTROY = VehicleDestroy
 - FLASH
