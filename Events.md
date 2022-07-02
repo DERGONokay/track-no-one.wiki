@@ -49,7 +49,7 @@ The following are the evens we are currently using
   - GainExperience_experience_id_140 (SQUAD)
 - ANT_REPAIR
   - GainExperience_experience_id_653
-  - unknown (SQUAD)
+  - GainExperience_experience_id_656 (SQUAD)
 - LIGHTING_REPAIR
   - GainExperience_experience_id_93
   - GainExperience_experience_id_134 (SQUAD)
